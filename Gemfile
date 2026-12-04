@@ -1,5 +1,6 @@
 # ------------------------------------------------------------------------------
-# NOTE: SIMP Puppet rake tasks support ruby 2.4.5
+# This file is not managed by puppetsync. CI runs these tasks on the Ruby
+# version set in .github/workflows/pr_tests.yml.
 # ------------------------------------------------------------------------------
 gem_sources = ENV.fetch('GEM_SERVERS','https://rubygems.org').split(/[, ]+/)
 
