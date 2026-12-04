@@ -1,6 +1,6 @@
 Summary: GPGKEYS
 Name: simp-gpgkeys
-Version: 4.0.0
+Version: 4.0.1
 Release: 1%{?dist}
 License: Public Domain
 Group: Applications/System
@@ -101,6 +101,12 @@ if [ -d '/var/www/yum/SIMP' ]; then
 fi
 
 %changelog
+* Thu Dec 03 2026 Steven Pritchard <steve@sicura.us> - 4.0.1-1
+- Add RPM-GPG-KEY-SIMP-7, the SIMP 7 release signing key
+  (fingerprint 9009 9AA7 6586 505C D312  674A D5D4 4528 71FB 0046)
+- Remove the expired RPM-GPG-KEY-SIMP-6 (expired 2024-03-25) and
+  RPM-GPG-KEY-SICURA-CE-RELEASE (expired 2025-04-18) keys
+
 * Wed Nov 25 2026 Hazel Caballero <hazel@sicura.us> - 4.0.0-1
 - Add the OpenVox, EPEL 9 and EPEL 10 keys. The OpenVox key is also
   installed in /etc/pki/rpm-gpg.
