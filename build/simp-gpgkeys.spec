@@ -1,6 +1,6 @@
 Summary: GPGKEYS
 Name: simp-gpgkeys
-Version: 4.0.1
+Version: 4.0.2
 Release: 1%{?dist}
 License: Public Domain
 Group: Applications/System
@@ -36,7 +36,6 @@ mkdir -p %{buildroot}/%{prefix}
 cp GPGKEYS/RPM-GPG-KEY-openvox %{buildroot}/%{_sysconfdir}/pki/rpm-gpg
 cp GPGKEYS/RPM-GPG-KEY-puppet* %{buildroot}/%{_sysconfdir}/pki/rpm-gpg
 cp GPGKEYS/RPM-GPG-KEY-SIMP* %{buildroot}/%{_sysconfdir}/pki/rpm-gpg
-cp GPGKEYS/RPM-GPG-KEY-SICURA* %{buildroot}/%{_sysconfdir}/pki/rpm-gpg
 cp GPGKEYS/* %{buildroot}/%{prefix}
 
 %clean
@@ -101,6 +100,11 @@ if [ -d '/var/www/yum/SIMP' ]; then
 fi
 
 %changelog
+* Fri Dec 04 2026 Steven Pritchard <steve@sicura.us> - 4.0.2-1
+- Fix the RPM build. 4.0.1 was never built, because the spec still
+  copied the removed RPM-GPG-KEY-SICURA-CE-RELEASE key; 4.0.2 is the
+  first release with the changes listed under 4.0.1
+
 * Thu Dec 03 2026 Steven Pritchard <steve@sicura.us> - 4.0.1-1
 - Add RPM-GPG-KEY-SIMP-7, the SIMP 7 release signing key
   (fingerprint 9009 9AA7 6586 505C D312  674A D5D4 4528 71FB 0046)
